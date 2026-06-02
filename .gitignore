@@ -1,0 +1,9 @@
+*.class
+*.dll
+*.so
+*.dylib
+*.exe
+*.o
+*.obj
+build/
+
