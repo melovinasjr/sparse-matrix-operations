@@ -4,6 +4,10 @@ Coursework project for Data Structures.
 
 This project implements sparse matrix conversion and transpose operations using a triplet representation. It includes a C backend and Java integration through JNI.
 
+## Coursework Note
+
+Built as an academic project to practice sparse data representation, matrix operations, and cross-language integration.
+
 ## Features
 
 - Dense matrix to triplet sparse representation
@@ -34,3 +38,10 @@ or on Windows:
 build.bat
 ```
 
+## Representation
+
+Sparse matrices are stored in triplet format:
+
+```text
+[numRows, numCols, numTerms, row0, col0, val0, row1, col1, val1, ...]
+```
