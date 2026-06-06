@@ -4,6 +4,10 @@ Coursework project for Data Structures.
 
 This project implements sparse matrix conversion and transpose operations using a triplet representation. It includes a C backend and Java integration through JNI.
 
+## Preview
+
+![Sparse Matrix Operations preview](assets/preview.png)
+
 ## Coursework Note
 
 Built as an academic project to practice sparse data representation, matrix operations, and cross-language integration.
